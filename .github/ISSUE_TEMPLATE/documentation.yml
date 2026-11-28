@@ -1,0 +1,10 @@
+name: Documentation issue
+description: Report inaccurate, missing, or confusing documentation.
+labels: [documentation]
+body:
+  - type: input
+    attributes: { label: Page or file }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Problem and verified correction }
+    validations: { required: true }

@@ -1,0 +1,19 @@
+name: Bug report
+description: Report reproducible incorrect behavior without sensitive data.
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: Reproduction, description: Include commands, minimal fixture, expected behavior, and actual behavior. }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Security Guard version }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Node and operating system }
+    validations: { required: true }
+  - type: checkboxes
+    attributes:
+      label: Safety
+      options:
+        - label: I removed credentials, private paths, and confidential findings.
+          required: true

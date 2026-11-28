@@ -1,0 +1,13 @@
+name: Feature request
+description: Propose a scoped capability with security boundaries.
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: { label: User problem and intended workflow }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Security, privacy, and compatibility constraints }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Acceptance tests }
+    validations: { required: true }

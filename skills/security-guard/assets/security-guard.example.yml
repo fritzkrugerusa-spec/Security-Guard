@@ -1,0 +1,10 @@
+version: 1
+profile: standard
+failOn: high
+online: false
+exclude:
+  - vendor/**
+  - generated/**
+scanners:
+  - builtin
+suppressions: []

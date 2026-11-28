@@ -1,0 +1,13 @@
+name: Scanner adapter proposal
+description: Propose a defensive external scanner integration.
+labels: [scanner]
+body:
+  - type: input
+    attributes: { label: Scanner, official URL, and license }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Version command and structured output format }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Network, privacy, execution, and distribution risks }
+    validations: { required: true }

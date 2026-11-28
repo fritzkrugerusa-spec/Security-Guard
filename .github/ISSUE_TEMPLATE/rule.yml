@@ -1,0 +1,16 @@
+name: Security rule proposal
+description: Propose an evidence-backed deterministic rule.
+labels: [rule]
+body:
+  - type: input
+    attributes: { label: Vulnerability and CWE }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Vulnerable case and evidence requirements }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Secure near-neighbors and false-positive risks }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Primary references }
+    validations: { required: true }
