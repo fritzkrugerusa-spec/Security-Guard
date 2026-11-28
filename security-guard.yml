@@ -1,0 +1,9 @@
+version: 1
+profile: standard
+failOn: high
+online: false
+exclude:
+  - packages/rules-engine/src/builtin.ts
+scanners:
+  - builtin
+suppressions: []

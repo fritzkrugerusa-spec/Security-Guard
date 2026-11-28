@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.tgz
+*.zip
+*.sha256
+.security-guard/
+security-guard-report.*
+security-guard.sarif
+*.log
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Security",
+      "description": "Local-first application, dependency, secret, infrastructure, MCP, and Agent Skill security workflows.",
+      "skills": [
+        "security-guard"
+      ]
+    }
+  ]
+}

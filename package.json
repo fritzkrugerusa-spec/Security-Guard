@@ -1,0 +1,70 @@
+{
+  "name": "@security-guard/security-guard",
+  "version": "0.1.0",
+  "description": "Local-first security toolkit and Agent Skill for software projects",
+  "license": "MIT",
+  "type": "module",
+  "private": false,
+  "bin": {
+    "security-guard": "dist/packages/cli/src/bin.js"
+  },
+  "exports": {
+    "./plugin-sdk": {
+      "types": "./dist/packages/plugin-sdk/src/index.d.ts",
+      "import": "./dist/packages/plugin-sdk/src/index.js"
+    },
+    "./types": {
+      "types": "./dist/packages/security-core/src/types.d.ts",
+      "import": "./dist/packages/security-core/src/types.js"
+    },
+    "./rules": {
+      "types": "./dist/packages/rules-engine/src/schema.d.ts",
+      "import": "./dist/packages/rules-engine/src/schema.js"
+    }
+  },
+  "files": [
+    "dist/",
+    "skills/",
+    "docs/",
+    "LICENSE",
+    "README.md",
+    "QUICKSTART.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "ROADMAP.md"
+  ],
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "node scripts/clean.mjs",
+    "dev": "tsx packages/cli/src/bin.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "check": "npm run typecheck && npm test && npm run build",
+    "pack:check": "node scripts/check-package.mjs",
+    "prepack": "npm run clean && npm run check",
+    "release:check-name": "node scripts/check-package-name.mjs"
+  },
+  "dependencies": {
+    "commander": "^14.0.2",
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  }
+}
